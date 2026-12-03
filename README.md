@@ -1,14 +1,5 @@
-## Seat Selection Feature
+## Booking Management
 
-The Bus Ticket Booking System provides an interactive seat selection feature.
-
-### Features
-- View available bus seats
-- Select preferred seats
-- Display booked seats as unavailable
-- Confirm selected seats before booking
-
-### Benefits
-- Easy seat selection
-- User-friendly interface
-- Better booking experience
+- Users can view their selected seats.
+- Users can review booking details.
+- Users can confirm their bus reservations.
