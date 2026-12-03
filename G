@@ -1,0 +1,7 @@
+This pull request adds the seat selection feature to the Bus Ticket Booking System.
+
+Features included:
+- View available bus seats
+- Select preferred seats
+- Display booked seats as unavailable
+- Improve the booking experience
